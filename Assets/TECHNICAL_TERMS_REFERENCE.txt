@@ -1,0 +1,289 @@
+═══════════════════════════════════════════════════════════
+   📚 TECHNICAL TERMS QUICK REFERENCE
+   (English Pronunciation & Explanation)
+═══════════════════════════════════════════════════════════
+
+UNITY TERMS:
+────────────────────────────────────────────────────────────
+
+GameObject
+• Pronunciation: "Game Object"
+• Meaning: Basic entity in Unity that represents objects in 
+  the game world (player, obstacles, UI elements, etc.)
+
+Component
+• Pronunciation: "Kum-poh-nent"
+• Meaning: Building blocks attached to GameObjects that 
+  define their behavior (scripts, colliders, renderers)
+
+Prefab
+• Pronunciation: "Pree-fab" (short for Pre-fabricated)
+• Meaning: Reusable template of a GameObject that can be 
+  instantiated multiple times
+
+Scene
+• Pronunciation: "Seen"
+• Meaning: Container for game content, like levels or menus
+
+Canvas
+• Pronunciation: "Can-vuss"
+• Meaning: Area where all UI elements are placed and rendered
+
+Rigidbody2D
+• Pronunciation: "Rigid-body Two-Dee"
+• Meaning: Component that enables physics simulation for 
+  2D objects (gravity, forces, collisions)
+
+Collider2D
+• Pronunciation: "Kuh-lie-der Two-Dee"
+• Meaning: Component that defines the physical shape for 
+  collision detection
+
+Animator
+• Pronunciation: "An-i-may-tor"
+• Meaning: Component that controls animations
+
+Inspector
+• Pronunciation: "In-spek-tor"
+• Meaning: Unity window that shows properties of selected 
+  objects
+
+Hierarchy
+• Pronunciation: "Hi-rar-kee"
+• Meaning: Window showing all GameObjects in the scene in 
+  a tree structure
+
+
+C# PROGRAMMING TERMS:
+────────────────────────────────────────────────────────────
+
+Singleton Pattern
+• Pronunciation: "Single-ton Pattern"
+• Meaning: Design pattern ensuring only one instance of a 
+  class exists
+
+SerializeField
+• Pronunciation: "Serial-ize Field"
+• Meaning: Attribute that makes private variables visible 
+  in Unity Inspector
+
+MonoBehaviour
+• Pronunciation: "Mono-Bee-hay-vyer"
+• Meaning: Base class all Unity scripts inherit from
+
+Awake()
+• Pronunciation: "Uh-wake"
+• Meaning: Unity method called when script instance is loaded
+
+Start()
+• Pronunciation: "Start"
+• Meaning: Unity method called before first frame update
+
+Update()
+• Pronunciation: "Up-date"
+• Meaning: Unity method called every frame
+
+void
+• Pronunciation: "Voyd"
+• Meaning: Return type indicating method returns nothing
+
+bool/boolean
+• Pronunciation: "Bool" or "Boo-lee-an"
+• Meaning: Data type with true or false values
+
+int/integer
+• Pronunciation: "Int" or "In-teh-jer"
+• Meaning: Whole number data type
+
+float
+• Pronunciation: "Float"
+• Meaning: Decimal number data type
+
+null
+• Pronunciation: "Null"
+• Meaning: Absence of value or reference
+
+Instance
+• Pronunciation: "In-stence"
+• Meaning: Specific occurrence of a class
+
+
+GAME DEVELOPMENT TERMS:
+────────────────────────────────────────────────────────────
+
+Endless Runner
+• Pronunciation: "End-less Run-ner"
+• Meaning: Game genre where player runs continuously and 
+  game has no end point
+
+Spawn
+• Pronunciation: "Spawn"
+• Meaning: To create or generate objects in the game world
+
+Procedural Generation
+• Pronunciation: "Pro-see-jur-al Jen-er-ay-shun"
+• Meaning: Automatic creation of content using algorithms
+
+Frame Rate / FPS
+• Pronunciation: "Frame Rate" / "F-P-S (Frames Per Second)"
+• Meaning: Number of images displayed per second
+
+Optimization
+• Pronunciation: "Op-ti-my-zay-shun"
+• Meaning: Improving performance and efficiency
+
+HUD
+• Pronunciation: "H-U-D (Heads-Up Display)"
+• Meaning: On-screen display showing game information
+
+UI/UX
+• Pronunciation: "U-I" (User Interface) / "U-X" (User Experience)
+• Meaning: Visual design and user interaction design
+
+Collision Detection
+• Pronunciation: "Kuh-lih-zhun Dee-tek-shun"
+• Meaning: System that detects when objects touch or overlap
+
+
+PHYSICS TERMS:
+────────────────────────────────────────────────────────────
+
+Velocity
+• Pronunciation: "Vuh-loss-i-tee"
+• Meaning: Speed with direction
+
+Gravity
+• Pronunciation: "Grav-i-tee"
+• Meaning: Force pulling objects downward
+
+Force
+• Pronunciation: "Force"
+• Meaning: Push or pull applied to objects
+
+Linear Velocity
+• Pronunciation: "Lin-ee-ar Vuh-loss-i-tee"
+• Meaning: Straight-line movement speed
+
+Raycast
+• Pronunciation: "Ray-cast"
+• Meaning: Invisible line shot to detect objects
+
+Trigger
+• Pronunciation: "Trig-ger"
+• Meaning: Collider that detects overlap without physical 
+  collision
+
+
+COMMON PHRASES TO USE:
+────────────────────────────────────────────────────────────
+
+"I implemented..."
+"The system uses..."
+"This ensures that..."
+"The purpose of this is..."
+"It works by..."
+"The advantage of this approach is..."
+"I chose this because..."
+"This allows us to..."
+"The main functionality includes..."
+"Let me demonstrate..."
+"As you can see here..."
+"This component is responsible for..."
+"The algorithm follows these steps..."
+"In terms of performance..."
+"From a technical perspective..."
+"The architecture consists of..."
+
+
+COMMON QUESTIONS STARTERS YOU MIGHT HEAR:
+────────────────────────────────────────────────────────────
+
+"Can you explain..."
+"Why did you choose..."
+"How does this work..."
+"What happens when..."
+"Show me where..."
+"What is the purpose of..."
+"How do you handle..."
+"What would happen if..."
+"Can you demonstrate..."
+"Walk me through..."
+
+
+RESPONSE STARTERS:
+────────────────────────────────────────────────────────────
+
+"Certainly, let me explain..."
+"That's a good question..."
+"The reason for this is..."
+"Technically speaking..."
+"In simple terms..."
+"The process works like this..."
+"Let me show you..."
+"According to Unity's documentation..."
+"Based on game design principles..."
+"The industry standard approach is..."
+
+
+PRONUNCIATION GUIDE:
+────────────────────────────────────────────────────────────
+
+Unity = "You-ni-tee"
+C-Sharp = "See Sharp" (C#)
+Android = "An-droyd"
+Algorithm = "Al-go-rith-um"
+Architecture = "Ar-ki-tek-chur"
+Encapsulation = "En-cap-su-lay-shun"
+Implementation = "Im-ple-men-tay-shun"
+Methodology = "Meth-od-ol-o-jee"
+Instantiate = "In-stan-shee-ate"
+Compiler = "Kum-pie-ler"
+Debug = "Dee-bug"
+Deploy = "Dee-ploy"
+Repository = "Ree-poz-i-tor-ee"
+Variable = "Vair-ee-uh-bul"
+Parameter = "Puh-ram-i-ter"
+Argument = "Ar-gyoo-ment"
+
+
+WORDS TO AVOID:
+────────────────────────────────────────────────────────────
+
+Instead of:           Say:
+────────────────────────────────────────────────────────────
+"Thing"            →  "Component" or "System"
+"Stuff"            →  "Features" or "Elements"
+"Make"             →  "Implement" or "Create"
+"Fix"              →  "Resolve" or "Debug"
+"Good"             →  "Efficient" or "Optimized"
+"Bad"              →  "Inefficient" or "Suboptimal"
+"A lot"            →  "Multiple" or "Several"
+"Code"             →  "Implementation" or "Logic"
+
+
+CONFIDENCE BUILDERS:
+────────────────────────────────────────────────────────────
+
+When you're not 100% sure:
+• "Based on my understanding..."
+• "In my implementation..."
+• "According to the documentation..."
+• "From what I've learned..."
+
+When demonstrating:
+• "Let me show you..."
+• "As you can see here..."
+• "Notice how this..."
+• "Observe what happens when..."
+
+When explaining design choices:
+• "I opted for this approach because..."
+• "This method was chosen due to..."
+• "The rationale behind this is..."
+• "Considering the requirements..."
+
+
+═══════════════════════════════════════════════════════════
+Remember: Speak slowly, clearly, and confidently.
+It's better to pause and think than to rush and make mistakes!
+═══════════════════════════════════════════════════════════

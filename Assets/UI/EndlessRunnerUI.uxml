@@ -1,0 +1,19 @@
+<!--
+2026-01-13 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+-->
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="EndlessRunnerUI.uss" />
+  <ui:VisualElement class="ui-root">
+
+    <!-- Score Display -->
+    <ui:Label name="ScoreText" class="score-text" text="Score: 0" />
+
+    <!-- Game Over Panel -->
+    <ui:VisualElement name="GameOverPanel" class="gameover-panel">
+      <ui:Label class="gameover-text" text="Game Over" />
+      <ui:Button name="RestartButton" class="restart-button" text="Restart" />
+    </ui:VisualElement>
+
+  </ui:VisualElement>
+</ui:UXML>

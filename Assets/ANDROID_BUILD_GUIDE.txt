@@ -1,0 +1,126 @@
+═══════════════════════════════════════════════════════════
+   ANDROID APK BUILD GUIDE - Dino Runner Game
+═══════════════════════════════════════════════════════════
+
+✅ AUTO-CONFIGURED SETTINGS (Already Applied!)
+───────────────────────────────────────────────────────────
+
+📱 SCREEN SETTINGS:
+   • Orientation: Landscape (Auto-rotate enabled)
+   • Fullscreen: Yes
+   • Status Bar: Hidden
+   • Resolution: Auto-scales for all devices
+
+🎮 PERFORMANCE SETTINGS:
+   • Target FPS: 60
+   • VSync: Disabled
+   • Anti-aliasing: Off (Better performance)
+   • Shadows: Disabled (2D game)
+   • Graphics Jobs: Enabled
+   • Multithreaded Rendering: Enabled
+
+⚙️ BUILD SETTINGS:
+   • Scripting Backend: IL2CPP
+   • Architecture: ARM64
+   • Min SDK: Android 7.1 (API 25)
+   • Target SDK: Auto
+
+🎨 UI SCALING:
+   • Canvas Scaler: Scale With Screen Size
+   • Reference Resolution: 1920x1080
+   • Match Mode: Balanced (0.5)
+   • Sprites: Using URP Unlit Material (Android compatible)
+
+🎯 INPUT:
+   • PC: Space bar to jump
+   • Mobile: 
+     ✅ TAP anywhere on screen to jump
+     ✅ SWIPE UP to jump (50px minimum swipe)
+
+
+═══════════════════════════════════════════════════════════
+   HOW TO BUILD APK
+═══════════════════════════════════════════════════════════
+
+STEP 1: Open Build Profiles
+   • File → Build Profiles
+
+STEP 2: Select Android
+   • Click on "Android" profile
+   • Make sure it's highlighted/active
+
+STEP 3: Build APK
+   • Click dropdown arrow next to "Build and Profile"
+   • Select "Build" (NOT "Build and Run")
+   • OR: Shift + Click on "Build and Profile" button
+
+STEP 4: Save APK
+   • Choose location (Desktop recommended)
+   • Name it: DinoRunner.apk
+   • Click "Save"
+
+STEP 5: Wait
+   • Build takes 5-15 minutes
+   • Do not close Unity during build!
+
+STEP 6: Install on Phone
+   • Transfer APK to phone
+   • Enable "Install from Unknown Sources"
+   • Install and play!
+
+
+═══════════════════════════════════════════════════════════
+   WHAT'S FIXED FOR ANDROID
+═══════════════════════════════════════════════════════════
+
+✅ Sprite Rendering:
+   • Fixed pink sprites issue
+   • Using URP-compatible materials
+   • All sprites (Player, Dino, Obstacles, Coins) work on Android
+
+✅ Touch Input:
+   • Tap anywhere to jump
+   • Already configured in PlayerMovement.cs
+
+✅ Screen Scaling:
+   • UI automatically scales to any screen size
+   • No more "desktop site" look
+   • Proper mobile UI sizing
+
+✅ Performance:
+   • Optimized for 60 FPS
+   • Disabled unnecessary features
+   • IL2CPP for better performance
+
+
+═══════════════════════════════════════════════════════════
+   TROUBLESHOOTING
+═══════════════════════════════════════════════════════════
+
+Q: "No Android devices plugged in" error?
+A: Use "Build" option, NOT "Build and Run"
+
+Q: Sprites still pink on Android?
+A: Rebuild APK - materials are now fixed
+
+Q: Screen looks weird on phone?
+A: Landscape mode will auto-activate after splash screen
+
+Q: Jump not working on phone?
+A: Make sure to tap during gameplay (after start menu)
+
+Q: APK size too large?
+A: IL2CPP builds are larger but faster
+
+
+═══════════════════════════════════════════════════════════
+   CONTACT & CREDITS
+═══════════════════════════════════════════════════════════
+
+Game Created by: Muhammad Sajawal Nasir
+Institution: FAST NUCES, Karachi
+
+All settings have been automatically configured.
+Just build the APK and enjoy! 🎮
+
+═══════════════════════════════════════════════════════════
